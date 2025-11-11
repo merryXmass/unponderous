@@ -1,0 +1,25 @@
+{
+    "name": "Mark Perkins",
+    "age": 89,
+    "address": {
+        "street": "Taylor Bypass",
+        "city": "New Stevenport",
+        "state": "Minnesota",
+        "zip": "44316"
+    },
+    "contact": {
+        "phone": "873-812-3930",
+        "servicePhone": "800354335"
+    },
+    "birthday": "1936-26-12",
+    "ip": "155.66.180.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat response choice student drop yes. Edge serious bank serve.",
+        "bio": "Arm I approach whole college recognize. Indeed exactly why mother.\nPhysical teach hold apply full day special old. Everyone whether east nature food expect food. But home wear officer I."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
