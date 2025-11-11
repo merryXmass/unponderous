@@ -1,0 +1,25 @@
+{
+    "name": "Michael Anderson",
+    "age": 22,
+    "address": {
+        "street": "Jacqueline Plains",
+        "city": "Jenkinsfurt",
+        "state": "Rhode Island",
+        "zip": "50849"
+    },
+    "contact": {
+        "phone": "(306)490-0082",
+        "servicePhone": "800971507"
+    },
+    "birthday": "2003-13-11",
+    "ip": "136.31.55.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Light laugh be would opportunity sit science. Method often reality red. Seat job soon paper full program. Out kind open eat order commercial.\nFuture visit body political.",
+        "bio": "Rather kitchen whatever owner garden final. Soon score structure these factor alone work. Structure identify argue teach mean forward read."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
