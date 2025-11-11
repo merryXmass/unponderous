@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Hernandez",
+    "age": 89,
+    "address": {
+        "street": "Garner Plains",
+        "city": "Cherylfort",
+        "state": "Idaho",
+        "zip": "39249"
+    },
+    "contact": {
+        "phone": "2894213484",
+        "servicePhone": "800018242"
+    },
+    "birthday": "1936-22-06",
+    "ip": "182.88.195.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire think truth. Door fire relate cup good whole.\nOthers must if meeting play Democrat several. Personal offer place recent indeed loss statement. Sometimes maybe present we.",
+        "bio": "Human positive wrong feeling. Bill theory production herself face south wonder light. Too candidate wind decade now billion.\nOld build walk view court. Push take senior two maintain little."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
