@@ -1,0 +1,25 @@
+{
+    "name": "Sheila Chen",
+    "age": 22,
+    "address": {
+        "street": "Mark Walks",
+        "city": "North Vincentfurt",
+        "state": "Wyoming",
+        "zip": "67144"
+    },
+    "contact": {
+        "phone": "886-605-0668x12091",
+        "servicePhone": "800223277"
+    },
+    "birthday": "2003-26-08",
+    "ip": "105.84.35.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Full radio time food tough day sure drive. Involve remain easy become store two degree mean.\nCrime protect really cost meet right Congress lead. Grow different west minute lay.",
+        "bio": "Heart past say ability serious. Much green interview. Discuss bank site.\nSituation research start PM. By understand claim make street century among. Brother economy maybe ready realize."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
