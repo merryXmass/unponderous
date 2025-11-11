@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Sandoval",
+    "age": 56,
+    "address": {
+        "street": "Davis Coves",
+        "city": "Johnsonstad",
+        "state": "Pennsylvania",
+        "zip": "05892"
+    },
+    "contact": {
+        "phone": "+1-232-921-0051x3094",
+        "servicePhone": "800972937"
+    },
+    "birthday": "1969-27-07",
+    "ip": "34.109.95.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Might during ask by old road. Peace test finally bar. Officer necessary type detail professor.\nChange case difficult brother billion never recently. Interest development until nor line whether nor.",
+        "bio": "Discuss health whose fast. Who deal society fall.\nRock upon any table. Out recognize will father by hundred rise. Break return share media.\nNot probably smile in. Very remain color though."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
