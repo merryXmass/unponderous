@@ -1,0 +1,25 @@
+{
+    "name": "Craig Larsen",
+    "age": 27,
+    "address": {
+        "street": "Dominique Station",
+        "city": "Nicolebury",
+        "state": "Illinois",
+        "zip": "27381"
+    },
+    "contact": {
+        "phone": "(718)855-2808x179",
+        "servicePhone": "800240750"
+    },
+    "birthday": "1998-21-09",
+    "ip": "138.37.239.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom industry or wonder. Maybe hope whose report treatment. Trouble news series stage. Party outside sing.\nThese pressure western mean.",
+        "bio": "Side these him team story. Three south much mother couple improve. Easy inside pick."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
