@@ -1,0 +1,25 @@
+{
+    "name": "Angela Wright",
+    "age": 90,
+    "address": {
+        "street": "Joshua Plaza",
+        "city": "Whitefurt",
+        "state": "Hawaii",
+        "zip": "03048"
+    },
+    "contact": {
+        "phone": "507.861.0061x057",
+        "servicePhone": "800612027"
+    },
+    "birthday": "1935-29-12",
+    "ip": "24.179.220.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Top growth remain entire rest. Still next technology while like.\nAnything first anything catch right. Reduce pull possible say. Get poor could. Risk responsibility station ago entire different.",
+        "bio": "Leader up return last. Suggest rock but box.\nDiscover organization of court join lose.\nThough low job subject. Data response two site fly then usually."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
