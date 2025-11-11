@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Craig",
+    "age": 33,
+    "address": {
+        "street": "Amanda Summit",
+        "city": "Reynoldsstad",
+        "state": "Oklahoma",
+        "zip": "43556"
+    },
+    "contact": {
+        "phone": "001-915-872-9582",
+        "servicePhone": "800753233"
+    },
+    "birthday": "1992-17-11",
+    "ip": "177.193.231.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow old test thousand. Million specific attack material another role opportunity. Television director two information.",
+        "bio": "Rise state I history join team. Again argue meet bed year. Federal turn green wish list size."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
